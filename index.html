@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="嘆嘆手作糖水铺 - 分享探店内容，享专属好礼" />
+    <meta name="theme-color" content="#FFF8F0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>嘆嘆手作糖水铺｜探店打卡中心</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+
+      <!-- Hero Banner -->
+      <section class="hero-section">
+        <div class="hero-bg">
+          <div class="hero-banner-grid">
+            <img
+              src="assets/storefront-opt.jpg"
+              alt="嘆嘆手作糖水铺 门头"
+              fetchpriority="high"
+              width="450"
+              height="300"
+              class="hero-banner-img"
+            />
+            <img
+              src="assets/dessert-opt.jpg"
+              alt="手作雪花冰"
+              fetchpriority="high"
+              width="300"
+              height="400"
+              class="hero-banner-img"
+            />
+          </div>
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <span class="hero-badge">HANDCRAFTED DESSERT</span>
+          <h1 class="hero-title">嘆嘆手作糖水铺</h1>
+          <p class="hero-title-en">Tan Tan Handmade Dessert</p>
+          <p class="hero-desc">
+            分享探店内容 · 享专属好礼<br/>
+            用镜头记录这份甜蜜，让更多人发现藏在街角的好味道
+          </p>
+          <button class="hero-cta" id="hero-cta" type="button">
+            <span>立即参与打卡</span>
+            <span class="cta-icon" aria-hidden="true">&#8595;</span>
+          </button>
+          <div class="hero-products">
+            <div class="hero-product-thumb">
+              <img
+                src="assets/dessert-thumb.jpg"
+                alt="手作雪花冰"
+                width="68"
+                height="68"
+              />
+            </div>
+            <div class="hero-product-thumb">
+              <img
+                src="assets/storefront-thumb.jpg"
+                alt="门店门头"
+                width="68"
+                height="68"
+              />
+            </div>
+            <div class="hero-product-thumb">
+              <img
+                src="assets/interior-thumb.jpg"
+                alt="店内环境"
+                width="68"
+                height="68"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 平台选择 -->
+      <section class="section animate-on-scroll" id="platform-section">
+        <h2 class="section-title">选择打卡平台</h2>
+        <p class="section-subtitle">选择你想发布的平台，分享你的探店体验</p>
+        <div class="section-divider" aria-hidden="true"><span>&#10047;</span></div>
+
+        <div class="platform-grid">
+          <button class="platform-btn xiaohongshu" type="button" data-platform="xiaohongshu">
+            <div class="platform-icon xhs-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L14.09 8.26L21 9.27L16 14.14L17.18 21.02L12 17.77L6.82 21.02L8 14.14L3 9.27L9.91 8.26L12 2Z" fill="white"/>
+              </svg>
+            </div>
+            <div class="platform-info">
+              <div class="platform-name">小红书</div>
+              <div class="platform-hint">复制文案+选图，发布探店笔记</div>
+            </div>
+            <span class="platform-arrow" aria-hidden="true">&#8250;</span>
+          </button>
+
+          <button class="platform-btn douyin" type="button" data-platform="douyin">
+            <div class="platform-icon dy-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12.5 2C12.5 2 12.5 8 12.5 10.5C12.5 13 10.5 15 8 15C5.5 15 3.5 13 3.5 10.5C3.5 8 5.5 6 8 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M17 4C17 4 17 9.5 17 11.5C17 14.5 14.5 17 11.5 17C8.5 17 6 14.5 6 11.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12.5 2C14.5 4 17 5 19.5 5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="platform-info">
+              <div class="platform-name">抖音</div>
+              <div class="platform-hint">扫码进入抖音门店，发布打卡</div>
+            </div>
+            <span class="platform-arrow" aria-hidden="true">&#8250;</span>
+          </button>
+
+          <button class="platform-btn dianping" type="button" data-platform="dianping">
+            <div class="platform-icon dp-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="white"/>
+              </svg>
+            </div>
+            <div class="platform-info">
+              <div class="platform-name">大众点评</div>
+              <div class="platform-hint">复制店名，去写评价分享体验</div>
+            </div>
+            <span class="platform-arrow" aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+
+        <div class="platform-tip">
+          <span class="tip-icon" aria-hidden="true">&#128161;</span>
+          点击按钮将自动复制文案，再打开对应APP发布
+        </div>
+      </section>
+
+      <!-- 推荐文案 -->
+      <section class="section animate-on-scroll" id="copy-section">
+        <h2 class="section-title">推荐文案</h2>
+        <p class="section-subtitle">每次打开随机生成，选择你喜欢的文案一键复制</p>
+        <div class="section-divider" aria-hidden="true"><span>&#10047;</span></div>
+
+        <div class="copy-card" data-copy-index="0">
+          <span class="copy-card-tag">随机文案</span>
+          <p class="copy-card-text">台山这家糖水铺太有松弛感了
+雪花冰绵密如云，入口即化的温柔</p>
+          <div class="copy-card-tags">
+            <span class="hashtag">#嘆嘆手作糖水铺</span>
+            <span class="hashtag">#台山探店</span>
+            <span class="hashtag">#雪花冰</span>
+          </div>
+          <button class="copy-btn" type="button">
+            <span class="btn-icon" aria-hidden="true">&#128203;</span> 一键复制文案
+          </button>
+        </div>
+
+        <div class="copy-card" data-copy-index="1">
+          <span class="copy-card-tag">随机文案</span>
+          <p class="copy-card-text">藏在台山的氛围感糖水铺
+新中式装修氛围感满满，拍照超级出片</p>
+          <div class="copy-card-tags">
+            <span class="hashtag">#嘆嘆手作糖水铺</span>
+            <span class="hashtag">#探店分享</span>
+            <span class="hashtag">#氛围感小店</span>
+          </div>
+          <button class="copy-btn" type="button">
+            <span class="btn-icon" aria-hidden="true">&#128203;</span> 一键复制文案
+          </button>
+        </div>
+
+        <div class="copy-card" data-copy-index="2">
+          <span class="copy-card-tag">随机文案</span>
+          <p class="copy-card-text">晚上最想待的小店大概就是这里
+晚上窝在这里喝碗糖水，一整天都值了</p>
+          <div class="copy-card-tags">
+            <span class="hashtag">#嘆嘆手作糖水铺</span>
+            <span class="hashtag">#晚上好去处</span>
+            <span class="hashtag">#台山生活</span>
+          </div>
+          <button class="copy-btn" type="button">
+            <span class="btn-icon" aria-hidden="true">&#128203;</span> 一键复制文案
+          </button>
+        </div>
+      </section>
+
+      <!-- 拍摄参考 -->
+      <section class="section animate-on-scroll" id="photo-section">
+        <h2 class="section-title">拍摄参考</h2>
+        <p class="section-subtitle">跟着拍，轻松出片</p>
+        <div class="section-divider" aria-hidden="true"><span>&#10047;</span></div>
+
+        <div class="photo-grid">
+          <div class="photo-item large">
+            <img
+              src="assets/dessert-opt.jpg"
+              alt="产品俯拍参考 - 雪花冰"
+              loading="lazy"
+              width="400"
+              height="180"
+            />
+            <div class="photo-item-label">
+              产品特写
+              <span class="photo-item-tip">45度角俯拍，突出雪花冰层次</span>
+            </div>
+          </div>
+
+          <div class="photo-item small">
+            <img
+              src="assets/storefront-opt.jpg"
+              alt="门店门头参考"
+              loading="lazy"
+              width="190"
+              height="140"
+            />
+            <div class="photo-item-label">
+              门店门头
+              <span class="photo-item-tip">正面全景拍摄</span>
+            </div>
+          </div>
+
+          <div class="photo-item small">
+            <img
+              src="assets/interior-opt.jpg"
+              alt="店内环境参考"
+              loading="lazy"
+              width="190"
+              height="140"
+            />
+            <div class="photo-item-label">
+              店内环境
+              <span class="photo-item-tip">角落特写更有氛围</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 发布流程 -->
+      <section class="section animate-on-scroll" id="steps-section">
+        <h2 class="section-title">如何领取好礼</h2>
+        <p class="section-subtitle">简单四步，轻松领取</p>
+        <div class="section-divider" aria-hidden="true"><span>&#10047;</span></div>
+
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">&#128248;</div>
+              <div class="step-body">
+                <div class="step-title">拍摄照片</div>
+                <div class="step-desc">在店内拍摄糖水产品或环境照片，至少3张</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">&#9998;</div>
+              <div class="step-body">
+                <div class="step-title">发布内容</div>
+                <div class="step-desc">在小红书/抖音/大众点评发布探店内容，带上话题标签</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">&#128244;</div>
+              <div class="step-body">
+                <div class="step-title">截图保存</div>
+                <div class="step-desc">发布成功后截图保存，确保内容与话题完整可见</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-number" aria-hidden="true">4</div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">&#127873;</div>
+              <div class="step-body">
+                <div class="step-title">向店员出示</div>
+                <div class="step-desc">向店员出示发布截图或上传至本页面，即可领取好礼</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 上传截图 -->
+      <section class="section animate-on-scroll" id="upload-section">
+        <h2 class="section-title">上传发布截图</h2>
+        <p class="section-subtitle">上传后即可领取专属好礼</p>
+        <div class="section-divider" aria-hidden="true"><span>&#10047;</span></div>
+
+        <div class="upload-area" id="upload-area" role="button" tabindex="0" aria-label="点击上传发布截图">
+          <div class="upload-placeholder" id="upload-placeholder">
+            <span class="upload-icon" aria-hidden="true">&#128247;</span>
+            <p class="upload-text">点击上传发布截图</p>
+            <p class="upload-hint">支持 JPG、PNG 格式，最大 10MB</p>
+          </div>
+          <div class="upload-preview" id="upload-preview">
+            <img id="preview-img" src="" alt="截图预览" />
+            <p class="file-name" id="file-name"></p>
+            <button class="change-file-btn" id="change-file-btn" type="button">重新选择</button>
+          </div>
+          <input
+            type="file"
+            accept="image/jpeg,image/png,image/webp"
+            class="file-input-hidden"
+            id="file-input"
+            aria-hidden="true"
+          />
+        </div>
+
+        <button class="submit-btn" id="submit-btn" disabled type="button">
+          <span class="btn-icon" aria-hidden="true">&#127873;</span> 提交并领取好礼
+        </button>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-actions">
+          <button class="download-source-btn" id="download-source-btn" type="button" aria-label="下载源码">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>下载源码</span>
+          </button>
+          <button class="config-toggle-btn" id="config-toggle" type="button" aria-label="后台配置">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+        </div>
+      </footer>
+
+      <!-- 安全区域底部留白 -->
+      <div class="safe-area-bottom" aria-hidden="true"></div>
+    </div>
+
+    <!-- ==================== 小红书打卡弹窗 ==================== -->
+    <div class="xhs-modal" id="xhs-modal" role="dialog" aria-modal="true" aria-label="小红书打卡引导">
+      <div class="xhs-modal-card">
+        <div class="xhs-modal-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2L14.09 8.26L21 9.27L16 14.14L17.18 21.02L12 17.77L6.82 21.02L8 14.14L3 9.27L9.91 8.26L12 2Z" fill="#FF2442"/></svg>
+        </div>
+        <h3 class="xhs-modal-title">文案已复制</h3>
+        <p class="xhs-modal-desc">请打开小红书发布探店笔记</p>
+        <div class="xhs-copy-preview" id="xhs-copy-preview"></div>
+        <div class="xhs-modal-actions">
+          <button class="xhs-action-btn xhs-self-btn" id="xhs-self-btn" type="button">
+            <span class="xhs-action-icon">&#128248;</span>
+            我自己拍
+          </button>
+          <button class="xhs-action-btn xhs-gallery-btn" id="xhs-gallery-btn" type="button">
+            <span class="xhs-action-icon">&#128247;</span>
+            使用店铺图片
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 小红书图片选择页 ==================== -->
+    <div class="xhs-gallery" id="xhs-gallery" role="dialog" aria-modal="true" aria-label="选择店铺图片">
+      <div class="xhs-gallery-header">
+        <button class="xhs-gallery-close" id="xhs-gallery-close" type="button" aria-label="返回">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <h3 class="xhs-gallery-title">选择店铺图片</h3>
+        <span class="xhs-gallery-hint">点击放大 · 长按保存</span>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="assets/xhs-1.jpg" alt="店铺图片1" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/xhs-2.jpg" alt="店铺图片2" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/xhs-3.jpg" alt="店铺图片3" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/xhs-4.jpg" alt="店铺图片4" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/dessert-opt.jpg" alt="手作雪花冰" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/storefront-opt.jpg" alt="门店门头" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/interior-opt.jpg" alt="店内环境" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/storefront-thumb.jpg" alt="门头缩略" loading="lazy" width="300" height="300" />
+        </div>
+        <div class="gallery-item">
+          <img src="assets/dessert-thumb.jpg" alt="甜品缩略" loading="lazy" width="300" height="300" />
+        </div>
+      </div>
+      <div class="xhs-gallery-footer">
+        <p>选择图片后长按保存到相册<br>然后打开小红书发布即可</p>
+      </div>
+    </div>
+
+    <!-- ==================== 图片放大查看 ==================== -->
+    <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="图片预览">
+      <button class="lightbox-close" id="lightbox-close-btn" type="button" aria-label="关闭">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <img id="lightbox-img" src="" alt="放大预览" />
+      <p class="lightbox-hint">长按图片可保存到相册</p>
+    </div>
+
+    <!-- ==================== 抖音引导弹窗 ==================== -->
+    <div class="douyin-guide-modal" id="douyin-guide-modal" role="dialog" aria-modal="true" aria-label="抖音打卡引导">
+      <div class="douyin-guide-card">
+        <div class="douyin-guide-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <path d="M12.5 2C12.5 2 12.5 8 12.5 10.5C12.5 13 10.5 15 8 15C5.5 15 3.5 13 3.5 10.5C3.5 8 5.5 6 8 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M17 4C17 4 17 9.5 17 11.5C17 14.5 14.5 17 11.5 17C8.5 17 6 14.5 6 11.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12.5 2C14.5 4 17 5 19.5 5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="douyin-guide-title">即将进入抖音门店打卡</h3>
+        <p class="douyin-guide-desc">
+          接下来将显示抖音门店二维码<br/>
+          请使用抖音扫码进入门店页面<br/>
+          然后拍摄打卡内容并发布
+        </p>
+        <div class="douyin-guide-steps">
+          <div class="douyin-guide-step">
+            <span class="step-dot">1</span>
+            <span>扫码进入抖音门店</span>
+          </div>
+          <div class="douyin-guide-step">
+            <span class="step-dot">2</span>
+            <span>拍摄打卡内容并发布</span>
+          </div>
+          <div class="douyin-guide-step">
+            <span class="step-dot">3</span>
+            <span>截图保存，回来上传领取好礼</span>
+          </div>
+        </div>
+        <button class="douyin-guide-enter" id="douyin-enter-btn" type="button">
+          进入抖音打卡
+        </button>
+        <button class="douyin-guide-cancel" id="douyin-guide-cancel" type="button">
+          暂不打卡
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== 抖音二维码弹窗 ==================== -->
+    <div class="douyin-qr-modal" id="douyin-qr-modal" role="dialog" aria-modal="true" aria-label="抖音二维码">
+      <div class="douyin-qr-card">
+        <button class="douyin-qr-back" id="douyin-qr-back" type="button" aria-label="返回">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="douyin-qr-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12.5 2C12.5 2 12.5 8 12.5 10.5C12.5 13 10.5 15 8 15C5.5 15 3.5 13 3.5 10.5C3.5 8 5.5 6 8 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M17 4C17 4 17 9.5 17 11.5C17 14.5 14.5 17 11.5 17C8.5 17 6 14.5 6 11.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12.5 2C14.5 4 17 5 19.5 5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="douyin-qr-title">长按识别二维码<br/>进入抖音打卡</h3>
+        <p class="douyin-qr-subtitle">打开抖音扫一扫，或长按识别</p>
+        <div class="douyin-qr-image-wrapper">
+          <img src="assets/douyin-qrcode.jpg" alt="抖音打卡二维码" width="220" height="220" />
+        </div>
+        <div class="douyin-qr-hint">
+          <strong>操作步骤：</strong><br/>
+          1. 长按二维码 → 识别进入抖音<br/>
+          2. 拍摄打卡内容 → 发布<br/>
+          3. 截图保存 → 回到打卡页上传
+        </div>
+        <button class="douyin-copy-btn" id="douyin-copy-btn" type="button">复制打卡文案</button>
+        <p class="douyin-qr-shop-name">嘆嘆手作糖水铺</p>
+      </div>
+    </div>
+
+    <!-- 配置面板遮罩 -->
+    <div class="config-overlay" id="config-overlay"></div>
+
+    <!-- 后台配置面板 -->
+    <div class="config-panel" id="config-panel" role="dialog" aria-modal="true" aria-label="后台配置">
+      <div class="config-header">
+        <h3 class="config-title">后台配置</h3>
+        <p class="config-desc">修改平台搜索词和推荐文案</p>
+      </div>
+
+      <!-- Tab 切换 -->
+      <div class="config-tabs">
+        <button class="config-tab-btn active" type="button" data-tab="xhs">小红书</button>
+        <button class="config-tab-btn" type="button" data-tab="douyin">抖音</button>
+        <button class="config-tab-btn" type="button" data-tab="dp">大众点评</button>
+      </div>
+
+      <!-- 小红书配置 -->
+      <div class="config-tab-content active" id="config-tab-xhs">
+        <div class="config-field">
+          <label for="cfg-xhsKeyword">搜索关键词</label>
+          <input type="text" id="cfg-xhsKeyword" placeholder="嘆嘆手作糖水铺" />
+        </div>
+        <div class="config-field">
+          <label for="cfg-xhsCopy">推荐文案（留空则随机生成）</label>
+          <textarea id="cfg-xhsCopy" rows="5" placeholder="留空则使用随机文案池..."></textarea>
+        </div>
+      </div>
+
+      <!-- 抖音配置 -->
+      <div class="config-tab-content" id="config-tab-douyin">
+        <div class="config-field">
+          <label for="cfg-douyinQrPath">二维码图片路径</label>
+          <input type="text" id="cfg-douyinQrPath" placeholder="assets/douyin-qrcode.jpg" />
+        </div>
+        <div class="config-field">
+          <label for="cfg-douyinCopy">推荐文案（留空则随机生成）</label>
+          <textarea id="cfg-douyinCopy" rows="5" placeholder="留空则使用随机文案池..."></textarea>
+        </div>
+      </div>
+
+      <!-- 大众点评配置 -->
+      <div class="config-tab-content" id="config-tab-dp">
+        <div class="config-field">
+          <label for="cfg-dpKeyword">搜索关键词</label>
+          <input type="text" id="cfg-dpKeyword" placeholder="嘆嘆手作糖水铺" />
+        </div>
+        <div class="config-field">
+          <label for="cfg-dpCopy">点评模板文案</label>
+          <textarea id="cfg-dpCopy" rows="5" placeholder="输入大众点评推荐文案..."></textarea>
+        </div>
+      </div>
+
+      <!-- 操作按钮 -->
+      <div class="config-actions">
+        <button class="config-reset-btn" id="config-reset" type="button">恢复默认</button>
+        <button class="config-save-btn" id="config-save" type="button">保存配置</button>
+      </div>
+    </div>
+
+    <!-- 成功弹窗 -->
+    <div class="success-modal" id="success-modal" role="dialog" aria-modal="true" aria-label="打卡成功">
+      <div class="success-card">
+        <span class="success-icon" aria-hidden="true">&#127881;</span>
+        <h3 class="success-title">打卡成功！</h3>
+        <p class="success-desc">
+          感谢你的分享，你的推荐让更多人发现了我们的甜蜜小铺
+        </p>
+        <div class="success-benefit">
+          <p class="success-benefit-title">你的专属好礼</p>
+          <p class="success-benefit-text">免费升级大份 / 任选加料一份</p>
+        </div>
+        <div class="success-qr-area">
+          <p class="success-qr-hint">分享给朋友，一起来打卡</p>
+          <div class="success-qr-wrap" id="success-qr-wrap">
+            <canvas id="success-qr-canvas"></canvas>
+          </div>
+          <p class="success-qr-desc">扫码即可打开打卡页</p>
+        </div>
+        <button class="success-close-btn" id="close-modal" type="button">
+          太好了，我知道了
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
